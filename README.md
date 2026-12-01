@@ -57,6 +57,7 @@ The most complete doc is available here: https://capgo.app/docs/plugins/asset-ca
 
 | Plugin version | Capacitor compatibility | Maintained |
 | -------------- | ----------------------- | ---------- |
+| v9.\*.\*       | v9.\*.\* (beta)         | Prerelease |
 | v8.\*.\*       | v8.\*.\*                | Yes        |
 | v7.\*.\*       | v7.\*.\*                | On demand  |
 
