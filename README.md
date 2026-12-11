@@ -211,8 +211,6 @@ const asset = await AssetCache.get({
 - Android stores files under the app internal files directory.
 - Web uses the browser Cache API and localStorage metadata as a development fallback.
 
-## API
-
 <!-- capgo-related-plugins:start -->
 ## Related Capgo Plugins
 
@@ -222,6 +220,8 @@ const asset = await AssetCache.get({
 - [`@capgo/capacitor-downloader`](https://github.com/Cap-go/capacitor-downloader) ([docs](https://capgo.app/docs/plugins/downloader/)) — Use `capacitor-downloader` for manual file downloads, or `capacitor-asset-cache` for automatic persistent caching & DOM binding of CDN images/videos.
 
 <!-- capgo-related-plugins:end -->
+
+## API
 
 <docgen-index>
 
