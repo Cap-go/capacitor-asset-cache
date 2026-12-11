@@ -213,6 +213,16 @@ const asset = await AssetCache.get({
 
 ## API
 
+<!-- capgo-related-plugins:start -->
+## Related Capgo Plugins
+
+### Related & complementary Capgo plugins
+
+- [`@capgo/capacitor-file`](https://github.com/Cap-go/capacitor-file) ([docs](https://capgo.app/docs/plugins/file/)) — Transparent local disk caching & DOM binding for large CDN images and videos. Higher-level automatic media cache so you don't have to wire `capacitor-downloader` + `capacitor-file` manually for CDN assets.
+- [`@capgo/capacitor-downloader`](https://github.com/Cap-go/capacitor-downloader) ([docs](https://capgo.app/docs/plugins/downloader/)) — Use `capacitor-downloader` for manual file downloads, or `capacitor-asset-cache` for automatic persistent caching & DOM binding of CDN images/videos.
+
+<!-- capgo-related-plugins:end -->
+
 <docgen-index>
 
 * [`configure(...)`](#configure)
